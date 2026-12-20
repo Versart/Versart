@@ -1,6 +1,6 @@
 ## Olá, meu nome é Wesley Versart
-- 📗  Estudo Sistemas de Informação no IFMA
-- 🔭 Desenvolvedor Back-end
+
+- 🔭 Analista de Sistemas
 
 
 <div align="center">
